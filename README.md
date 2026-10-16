@@ -153,9 +153,6 @@ I apply structured development practices when working on software projects:
 
 Currently developing practical experience with:
 
-* AWS EC2
-* AWS S3
-* IAM
 * Docker
 * Linux
 * Git & GitHub
