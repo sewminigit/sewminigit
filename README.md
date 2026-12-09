@@ -2,7 +2,7 @@
 
 🎓 **BSc (Hons) Information Technology Undergraduate**
 
-I am an Information Technology undergraduate with a strong interest in **Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cybersecurity, Cloud Computing, and Project Management**.
+I am an Information Technology undergraduate with a strong interest in **Artificial Intelligence, Machine Learning, Software Engineering, Cloud Computing.
 
 I enjoy building practical technology solutions, exploring intelligent systems, analyzing data, and developing software projects using modern development practices.
 
